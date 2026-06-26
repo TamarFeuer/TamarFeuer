@@ -1,39 +1,35 @@
-<h1>Hi 👋, I'm Tamar</h1> 
-<h3>A passionate software engineering student and psychologist, 
-driven by the realization that AI can offer real emotional support -
-perhaps more than we ever expected</h3>
-<img  alt="Coding" width="600" src="https://miro.medium.com/v2/resize:fit:720/format:webp/0*BHtUovTaQaY2rVRN">
+# Tamar Feuer
 
-Currently studying in Codam, Amsterdam
-<br>
+Software engineer based in Amsterdam. Graduated from Codam College (42 Network) in May 2026. MSc in Psychology cum laude from VU Amsterdam. 15 years running a business before transitioning into tech.
 
-<table><tr><td style="text-align: center; vertical-align: middle;">
-  Languages & Tools
-</td>
-<td style="vertical-align: middle; padding-left:   10px;">
-  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/>
-  </a>
-  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/>
-  </a>
-  <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/>
-  </a>
-  <a href="https://www.linux.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/>
-  </a>
-  <a href="https://unity.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/>
-  </a>
-</td></tr></table>
+I think like an engineer, communicate like a psychologist, and execute like a founder.
 
-<table align="left"><tr><td style="text-align: center; vertical-align: middle;">
-  Connect with me <br>
-</td>
-<td style="vertical-align: middle; padding-left:   10px;">
-  <a href="https://linkedin.com/in/tamarfeuer" target="blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="tamarfeuer" height="30" width="40" />
-  </a>
-</td></tr></table>
+---
 
+## What I work on
+
+I build full-stack systems with a focus on clean architecture, practical system design, and the intersection of AI tools and developer workflows. I am particularly interested in how AI adoption changes the way developers make decisions and trade-offs in practice.
+
+---
+
+## Current projects
+
+**find-me-an-internship** — AI-powered internship matcher. Users upload a CV as a PDF and get live job listings ranked by fit, each with a short explanation. Built with FastAPI, the Anthropic Claude API, and a dependency-free TypeScript frontend. Implemented concurrent scoring with asyncio, prompt caching, and structured output parsing.
+
+**My-simple-weather-API** — Full-stack .NET Web API built in C# with Clean Architecture (Controller, Service, Repository, Model layers). Angular frontend with NgRx state management. Built under the mentorship of a senior software developer at Van Lanschot Kempen.
+
+---
+
+## Stack
+
+**Languages:** C, C++, C#, TypeScript, JavaScript, Python, SQL
+
+**Frameworks & tools:** .NET, Angular, NgRx, FastAPI, Django, Docker, PostgreSQL, Redis, Nginx
+
+**Currently learning:** Azure (AZ-900)
+
+---
+
+## Connect
+
+[LinkedIn](https://linkedin.com/in/tamarfeuer)
