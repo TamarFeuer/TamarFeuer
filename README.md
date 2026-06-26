@@ -24,7 +24,7 @@ I build full-stack systems with a focus on clean architecture, practical system 
 
 **Languages:** C, C++, C#, TypeScript, JavaScript, Python, SQL
 
-**Frameworks & tools:** .NET, Angular, NgRx, FastAPI, Django, Docker, PostgreSQL, Redis, Nginx
+**Frameworks & tools:** .NET, Angular, NgRx, FastAPI, Django, Docker, PostgreSQL, Nginx
 
 **Currently learning:** Azure (AZ-900)
 
