@@ -9,7 +9,7 @@ I studied at [Codam Coding College](https://codam.nl/), part of the 42 network. 
 ## Stack
 **Languages:** C, C++, C#, TypeScript, JavaScript, Python, SQL
 **Frameworks & tools:** .NET, Angular, NgRx, FastAPI, Django, Docker, PostgreSQL
-**Currently learning:** Azure (AZ-900)
+**Currently learning:** AI-901
 
 ---
 
