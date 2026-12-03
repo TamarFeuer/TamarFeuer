@@ -7,8 +7,11 @@ I studied at [Codam Coding College](https://codam.nl/), part of the 42 network. 
 ---
 
 ## Stack
-**Languages:** C, C++, C#, TypeScript, JavaScript, Python, SQL
-**Frameworks & tools:** .NET, Angular, NgRx, FastAPI, Django, Docker, PostgreSQL
+
+**Focus now:** DevSecOps on Azure and DAST of .NET APIs. Running OWASP ZAP and building an LLM agent on Azure AI Foundry that probes a target app.
+
+**Languages:** Python, C#, TypeScript, JavaScript, SQL, KQL, C, C++
+**Frameworks & tools:** .NET, Azure Functions, Bicep, Azure AI Foundry, Docker, CI/CD pipelines, Angular, NgRx, FastAPI, Django, PostgreSQL
 **Currently learning:** GH-900
 
 ---
